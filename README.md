@@ -9,3 +9,5 @@
   ./practica_3_pt_1.txt BRAF expresion_genica.tsv
 
   # Practica_3_pt_2
+  
+  # Analisis_fasta.sh (Practica_3_pt_3)
