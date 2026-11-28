@@ -1,0 +1,14 @@
+>Bloque 1
+Detectar todos los archivos .fasta y guardarlos en una lista (lista_archivos) (*.fasta)
+Crear un archivo (resumen_secuencias.txt) para guardar los resultados
+
+>Bloque 2
+hacer un bucle que actúe sobre todas las muestras (for loop)
+	crear un contador que inicie con 0
+	que detecte la informacion de dentro de los textos
+		Si empieza por ">" que se le sume uno al contador
+	Que los datos obtenidos vayan al archivo resumen_secuencias.txt y que salgan asi: archivo + ": " + contador
+	Fin
+
+>Bloque 3
+Mensaje de finalización en la terminal

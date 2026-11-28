@@ -1,0 +1,13 @@
+#!/bin/bash
+gen="$1"
+archivo_entrada="$2"
+#En el paso anterior he indicado como me voy a referir a las variables en el codigo para utilizarlas en el Script
+grep -i "$gen" "$archivo_entrada" > resultados.txt
+#En este comando acabo de indicar a Grep que buscar y donde mediante las variables. Ademas de indicarle donde me ha de guardar la información
+coincidencias=$(wc -l < resultados.txt)
+#Acabo de establecer otra variable
+echo "Gen analizado: $gen"
+echo "Coincidencias_encontradas: $coincidencias"
+#Echo sirve para que te escriba una determunada información. En este caso los genes analizados y las coincidencias de estos
+echo "Analisis finalizado" > informe_de_expresion.txt
+#Aqui tambien usamos echo como antes, pero esta vez el resultado se guardara en un archivo en lugar de en la terminal
