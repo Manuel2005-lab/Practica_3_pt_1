@@ -9,6 +9,6 @@
   ./practica_3_pt_1.txt BRAF expresion_genica.tsv
 
   # Practica_3_pt_2
-Pseudocódigo diseñado para procesar varios archivos .fasta y detectar las secuencias de interés que hay en estos para por ultimo generar un informe con los resultados. Este Pseudocódigo tiene la función de guiarme en que hacer a la hora de programar, ya que me permite saber que busco hacer en cada parte
+Pseudocódigo diseñado para procesar varios archivos .fasta, contar las secuencias de ADN que hay en estos y por último generar un informe con los resultados (Nombre del archivo: Número de secuencias). Este pseudocódigo tiene la función de guiarme sobre qué hacer a la hora de programar, ya que me permite saber qué busco hacer en cada parte para evitar desviarme
   
   # Analisis_fasta.sh (Practica_3_pt_3)
