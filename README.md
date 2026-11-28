@@ -15,7 +15,7 @@
 # Analisis_fasta.sh (Practica_3_pt_3)
 -Script en Bash que cuenta las secuencias de ADN que hay en los archivos .fasta, para después generar un informe tal y como lo dice el pseudocódigo. 
 -Para detectar las secuencias usa el ">" que hay en su inicio.
--El informe resultante ira a un archivo cuyo nombre es "resumen_secuencias.txt" La información se organizará en su interior de esta forma: (Nombre del archivo: Número de secuencias).
+-El informe resultante irá a un archivo cuyo nombre es "resumen_secuencias.txt" La información se organizará en su interior de esta forma: (Nombre del archivo: Número de secuencias).
 -Además, mostrará un texto en la pantalla indicando que se ha completado su función
 -Para facilitar la comprensión, el archivo se ha estructurado en tres bloques (tal y como lo he puesto en el pseudocódigo)
 -Para su uso se ha de poner:
